@@ -1,0 +1,261 @@
+@media (max-width: 1340px) {
+  .hero-text h1 {
+    font-size: 3rem;
+  }
+  .hero-image img {
+    max-width: 400px;
+    height: auto;
+    position: absolute;
+    top: 50px;
+    right: 0;
+  }
+  .hero-right-img {
+    width: 350px;
+  }
+  .how-we-work h2 {
+    font-size: 2.5rem;
+  }
+}
+@media (max-width: 1110px) {
+  .hero-image img {
+    position: static;
+  }
+  .hero {
+    padding: 5rem 2rem 0rem;
+  }
+  .hero-right-img {
+    width: 250px;
+  }
+  header {
+    padding: 1.5rem 2rem;
+  }
+  .hero-sub-section {
+    gap: 2rem;
+  }
+  footer {
+    padding: 4rem 2rem;
+  }
+  .how-we-work {
+    margin: 0 5rem 8rem;
+  }
+  .how-we-work h2 {
+    font-size: 2rem;
+    max-width: 50%;
+  }
+  .differences {
+    padding: 10rem 2rem 5rem;
+  }
+}
+@media (max-width: 904px) {
+  .how-we-work {
+    padding: 4rem 2rem;
+  }
+}
+@media (max-width: 768px) {
+  header {
+    padding: 1rem 2rem;
+    align-items: center;
+    display: block;
+    position: fixed;
+    width: 100%;
+  }
+  .menu-btn img {
+    width: auto;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+
+    background-image: url(../images/bg-pattern-mobile-nav.svg),
+      linear-gradient(hsl(256, 26%, 20%), hsl(256, 26%, 20%));
+    background-repeat: no-repeat;
+    background-position: bottom;
+    background-size: 100%;
+    box-shadow: 0 10px 16px rgba(0, 0, 0, 0.3);
+    padding: 5rem 0;
+    position: fixed;
+    right: 0;
+    top: 60px;
+    width: 100%;
+    height: 100vh;
+  }
+
+  nav a,
+  nav .btn {
+    color: #fff;
+    margin: 0 10px;
+    font-size: 0.8rem;
+    display: block;
+  }
+  nav a:hover,
+  nav .btn {
+    color: hsl(216, 30%, 68%);
+  }
+  #menu {
+    display: block;
+  }
+
+  .hero {
+    padding: 3rem 0rem 0;
+    text-align: center;
+    background: hsl(256, 26%, 20%)
+      url("images/bg-pattern-intro-right-mobile.svg") no-repeat bottom right;
+  }
+
+  .hero-sub-section {
+    flex-direction: column;
+    position: relative;
+  }
+  .hero-image {
+    order: -1;
+    width: 100%;
+  }
+  .desktop-img {
+    display: none;
+  }
+  .mobile-img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .hero-text hr {
+    display: none;
+  }
+  .hero-text {
+    max-width: 100%;
+    padding-bottom: 2rem;
+  }
+
+  .hero-text h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+  }
+
+  .hero-text p {
+    font-size: 0.9rem;
+  }
+
+  .hero-image img {
+    position: static;
+    width: 100%; /* Ensure full width */
+    height: auto; /* Maintain aspect ratio */
+    max-width: 100%; /* Prevent overflow */
+  }
+
+  .hero-right-img,
+  .hero-left-img {
+    display: none;
+  }
+
+  .differences {
+    padding: 3rem 2rem;
+    text-align: center;
+  }
+
+  .differences .section-divider {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .differences h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .difference-items {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .item {
+    max-width: 100%;
+    margin-bottom: 3rem;
+    text-align: center;
+  }
+
+  .item .icon {
+    margin-bottom: 1rem;
+  }
+
+  .item h3 {
+    font-size: 1.5rem;
+  }
+
+  .item p {
+    font-size: 0.85rem;
+  }
+
+  .how-we-work {
+    flex-direction: column;
+    text-align: center;
+    margin: 0 2rem 5rem;
+    padding: 2rem;
+    background: hsl(256, 26%, 20%)
+      url("images/bg-pattern-how-we-work-mobile.svg") no-repeat bottom right;
+  }
+
+  .how-we-work h2 {
+    font-size: 2rem;
+    max-width: 100%;
+    margin-bottom: 1.5rem;
+  }
+
+  .how-we-work span {
+    display: block;
+  }
+
+  .how-we-work .btn {
+    padding: 8px 20px;
+  }
+
+  footer {
+    padding: 3rem 2rem;
+    text-align: center;
+    background: #f8f8f8 url("images/bg-pattern-footer-mobile.svg") no-repeat top
+      left;
+    padding-bottom: 0;
+  }
+
+  .footer-social-icon {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-logo {
+    margin-bottom: 1rem;
+  }
+
+  .social-icons {
+    margin-top: 1rem;
+  }
+
+  .footer-links {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-links div {
+    margin-bottom: 2rem;
+  }
+
+  .footer-links h4 {
+    margin-bottom: 1rem;
+  }
+
+  .footer-links a {
+    font-size: 0.8rem;
+    margin-bottom: 0.5rem;
+  }
+}
+@media (max-width: 425px) {
+  .hero-image {
+    width: 100%;
+  }
+}
